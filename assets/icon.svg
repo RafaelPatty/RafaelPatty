@@ -1,0 +1,31 @@
+<svg width="240" height="290" viewBox="0 0 240 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="voidGlow" cx="50%" cy="50%" r="48%">
+      <stop offset="28%" stop-color="#090412" />
+      <stop offset="45%" stop-color="#f3e8ff" />
+      <stop offset="56%" stop-color="#a855f7" />
+      <stop offset="75%" stop-color="#4c1d95" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#090412" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090412" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#090412" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="240" height="290" rx="10" fill="#090412" stroke="#3b0764" stroke-width="1.5" />
+
+  
+  <circle cx="120" cy="145" r="88" fill="url(#voidGlow)" />
+  
+  
+  <circle cx="120" cy="145" r="38" fill="#090412" stroke="#e9d5ff" stroke-width="1.5" />
+
+  
+  <line x1="28" y1="145" x2="212" y2="145" stroke="url(#horizon)" stroke-width="1.2" />
+
+  
+  <text x="120" y="252" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="11" letter-spacing="2">DOMAIN // 0x∞</text>
+  <text x="120" y="270" text-anchor="middle" fill="#6b21a8" font-family="monospace" font-size="10" letter-spacing="1.5">UNLIMITED_VOID</text>
+</svg>

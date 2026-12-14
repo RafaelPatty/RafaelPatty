@@ -1,0 +1,34 @@
+<svg width="620" height="290" viewBox="0 0 620 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="620" height="290" rx="10" fill="#090412" stroke="#3b0764" stroke-width="1.5"/>
+  
+  <circle cx="22" cy="20" r="5" fill="#6b21a8"/>
+  <circle cx="40" cy="20" r="5" fill="#9333ea"/>
+  <circle cx="58" cy="20" r="5" fill="#c084fc"/>
+  <text x="310" y="24" text-anchor="middle" fill="#7e22ce" font-family="monospace" font-size="12">rafael:~/my_readme $ neofetch</text>
+  <line x1="0" y1="38" x2="620" y2="38" stroke="#2e1065" stroke-width="1"/>
+
+  <text x="24" y="100" font-family="monospace" font-size="14">
+    <tspan fill="#c084fc" font-weight="bold">Username:</tspan>
+    <tspan fill="#f3e8ff"> Rafael Patty</tspan>
+  </text>
+
+  <text x="24" y="128" font-family="monospace" font-size="14">
+    <tspan fill="#c084fc" font-weight="bold">WhoamI:</tspan>
+    <tspan fill="#e9d5ff"> Computer Engineering Student @ FIUBA</tspan>
+  </text>
+
+  <text x="24" y="156" font-family="monospace" font-size="14">
+    <tspan fill="#c084fc" font-weight="bold">Location:</tspan>
+    <tspan fill="#e9d5ff"> Buenos Aires, Argentina</tspan>
+  </text>
+
+  <text x="24" y="184" font-family="monospace" font-size="14">
+    <tspan fill="#c084fc" font-weight="bold">Fuel:</tspan>
+    <tspan fill="#e9d5ff"> Coffee &amp; Coffee</tspan>
+  </text>
+
+  <text x="24" y="212" font-family="monospace" font-size="14">
+    <tspan fill="#c084fc" font-weight="bold">Interests:</tspan>
+    <tspan fill="#e9d5ff"> Cybersecurity - Machine Learning </tspan>
+  </text>
+</svg>
