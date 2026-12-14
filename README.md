@@ -53,13 +53,9 @@
 ## Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jos%C3%A9-rafael-patty-1379a0430/">
-    <img src="https://img.shields.io/badge/LinkedIn-110b29?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/jos%C3%A9-rafael-patty-1379a0430/"><img src="https://img.shields.io/badge/LinkedIn-110b29?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:rafaelpatty008@gmail.com">
-    <img src="https://img.shields.io/badge/Email-110b29?style=for-the-badge&logo=gmail&logoColor=ff6ec7" alt="Email" />
-  </a>
+  <a href="mailto:rafaelpatty008@gmail.com"><img src="https://img.shields.io/badge/Email-110b29?style=for-the-badge&logo=gmail&logoColor=ff6ec7" alt="Email" /></a>
 </p>
 
 <p align="center">
